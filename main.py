@@ -5,7 +5,8 @@ The contest asks for one line of 140 characters or fewer: the excuse
 a developer blurts out the instant the production database is gone.
 The line is a circular blame loop between prod and staging — the
 kind of thing that actually comes out of your mouth in the first
-second after the deploy, before your brain catches up.
+second after the deploy, before your brain catches up. Each half
+of the sentence explains the other half, so the excuse never ends.
 
 The entry is one line of at most 140 characters; the asserts below
 enforce the gate before any file is written.
